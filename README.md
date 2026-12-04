@@ -4,7 +4,7 @@
 
 ### Software Engineer & Backend Developer
 
-[![Portfolio](./assets/badges/Portfolio-4EAA25.svg)](https://alihradwan.github.io)
+[![Portfolio](./assets/badges/Portfolio-4EAA25.svg)](https://alihradwan.com)
 [![LinkedIn](./assets/badges/LinkedIn-2088FF.svg)](https://linkedin.com/in/alihradwan)
 [![GitHub](https://img.shields.io/badge/GitHub-8b5cf6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alihradwan)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/alihradwan)
@@ -134,8 +134,9 @@ Brings hands-on experience in DevOps practices (**Docker**, **Nginx**, **AWS**, 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=alihradwan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alihradwan&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" alt="Top Languages" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alihradwan&theme=tokyonight" alt="GitHub Stats" height="165" />
+<!-- <img src="https://github-stats-extended.vercel.app/api?username=alihradwan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" height="165" /> -->
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=alihradwan&layout=compact&theme=tokyonight&hide_border=true&hide=html,css,scss" alt="Top Languages" height="165" />
 
 </div>
 
