@@ -146,7 +146,7 @@ Brings hands-on experience in DevOps practices (**Docker**, **Nginx**, **AWS**, 
 
 <div align="center">
 
-[![Email](./assets/badges/Email_Me-0A63F5.svg)](mailto:alihradwan@outlook.com)
+[![Email](./assets/badges/Email_Me-0A63F5.svg)](mailto:hello@alihradwan.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+201001192593)
 
 </div>
