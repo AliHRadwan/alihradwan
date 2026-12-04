@@ -93,7 +93,7 @@ Brings hands-on experience in DevOps practices (**Docker**, **Nginx**, **AWS**, 
 |---|---|
 | **Tech** | Laravel, Vue.js, TailwindCSS, MySQL, Redis, Stripe |
 | **Features** | Sanctum Auth, Email Verification, Stripe Checkout, Webhook Processing, Filament Admin Dashboard, Image Optimization, Pest Testing, Scramble API Documentation |
-| **Links** | [![Demo](https://img.shields.io/badge/Video_Demo-ff0000?style=flat-square&logo=youtube)](https://youtu.be/_3LmZhpbWjg) [![GitHub](https://img.shields.io/badge/GitHub_Repo-8b5cf6?style=flat-square&logo=github)](https://https://github.com/alihradwan/LaraTicket) |
+| **Links** | [![Demo](https://img.shields.io/badge/Video_Demo-ff0000?style=flat-square&logo=youtube)](https://youtu.be/_3LmZhpbWjg) [![GitHub](https://img.shields.io/badge/GitHub_Repo-8b5cf6?style=flat-square&logo=github)](https://github.com/alihradwan/LaraTicket) |
 
 ---
 
@@ -134,8 +134,8 @@ Brings hands-on experience in DevOps practices (**Docker**, **Nginx**, **AWS**, 
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alihradwan&theme=tokyonight" alt="GitHub Stats" height="165" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alihradwan&theme=tokyonight" alt="Top Languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=alihradwan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alihradwan&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" alt="Top Languages" height="165" />
 
 </div>
 
